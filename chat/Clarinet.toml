@@ -1,0 +1,11 @@
+[project]
+name = "chat"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.securechat]
+path = "contracts/securechat.clar"
+depends_on = []
